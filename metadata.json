@@ -1,0 +1,6 @@
+{
+  "name": "JTK AI BUILDER",
+  "description": "Mobile-friendly app and website builder prototype for creating, previewing, and exporting Android apps, iPhone apps, and websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
