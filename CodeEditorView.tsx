@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Check, Copy, Download, Eye, Play, RotateCcw } from 'lucide-react';
-import { ProjectRecord } from '../types/builder';
+import { ProjectRecord } from './builder';
 
 interface CodeEditorViewProps {
   project: ProjectRecord | null;
