@@ -7,14 +7,14 @@ import { MobileBottomNav } from './MobileBottomNav';
 import { MyProjectsView } from './MyProjectsView';
 import { ProjectPreview } from './ProjectPreview';
 import { TopNav } from './TopNav';
-import { buildLagosRunnerStarter, buildStarterProjects } from './data/starterProjects';
-import { AccentTheme, NavSection, ProjectRecord, TargetPlatform } from './types/builder';
+import { ... } from './starterProjects';
+import { ... } from './builder';
 import {
   buildStandaloneHtml,
   createProjectRecord,
   generateProjectFiles,
   GeneratorOptions,
-} from './utils/appGenerator';
+} from './appGenerator';
 
 const STORAGE_KEY = 'jtk_ai_builder_projects_v2';
 
