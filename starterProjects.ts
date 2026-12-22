@@ -1,5 +1,5 @@
-import { ProjectRecord, PromptTemplate } from '../types/builder';
-import { generateProjectFiles } from '../utils/appGenerator';
+import { ProjectRecord, PromptTemplate } from './builder';
+import { generateProjectFiles } from './appGenerator';
 
 export const PROMPT_TEMPLATES: PromptTemplate[] = [
   {
