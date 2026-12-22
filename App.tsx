@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
-import { CodeEditorView } from './components/CodeEditorView';
-import { CreatorWorkspace } from './components/CreatorWorkspace';
-import { DashboardView } from './components/DashboardView';
-import { ExportView } from './components/ExportView';
-import { MobileBottomNav } from './components/MobileBottomNav';
-import { MyProjectsView } from './components/MyProjectsView';
-import { ProjectPreview } from './components/ProjectPreview';
-import { TopNav } from './components/TopNav';
+import { CodeEditorView } from './CodeEditorView';
+import { CreatorWorkspace } from './CreatorWorkspace';
+import { DashboardView } from './DashboardView';
+import { ExportView } from './ExportView';
+import { MobileBottomNav } from './MobileBottomNav';
+import { MyProjectsView } from './MyProjectsView';
+import { ProjectPreview } from './ProjectPreview';
+import { TopNav } from './TopNav';
 import { buildLagosRunnerStarter, buildStarterProjects } from './data/starterProjects';
 import { AccentTheme, NavSection, ProjectRecord, TargetPlatform } from './types/builder';
 import {
