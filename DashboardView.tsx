@@ -11,7 +11,7 @@ import {
   Sparkles,
   TabletSmartphone,
 } from 'lucide-react';
-import { NavSection, ProjectRecord, TargetPlatform } from '../types/builder';
+import { NavSection, ProjectRecord, TargetPlatform } from './builder';
 
 interface DashboardViewProps {
   projects: ProjectRecord[];
