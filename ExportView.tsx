@@ -10,7 +10,7 @@ import {
   FolderArchive,
   Smartphone,
 } from 'lucide-react';
-import { ProjectRecord } from '../types/builder';
+import { ProjectRecord } from '.q/builder';
 import {
   createWorkspaceBundleJson,
   createWorkspaceZipBlob,
