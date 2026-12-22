@@ -1,5 +1,5 @@
 import { Download } from 'lucide-react';
-import { NavSection } from '../types/builder';
+import { NavSection } from './builder';
 
 interface TopNavProps {
   activeSection: NavSection;
