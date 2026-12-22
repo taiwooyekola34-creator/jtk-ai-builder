@@ -6,7 +6,7 @@ import {
   ProjectRecord,
   TargetPlatform,
   WebsiteStyle,
-} from '../types/builder';
+from './builder'
 
 interface AccentPalette {
   label: string;
