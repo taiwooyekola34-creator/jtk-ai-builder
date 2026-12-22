@@ -9,7 +9,7 @@ import {
   Search,
   Trash2,
 } from 'lucide-react';
-import { ProjectRecord, TargetPlatform } from '../types/builder';
+import { ProjectRecord, TargetPlatform } from './builder';
 
 interface MyProjectsViewProps {
   projects: ProjectRecord[];
