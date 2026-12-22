@@ -1,5 +1,5 @@
 import { Code2, Eye, FolderKanban, Home, Sparkles } from 'lucide-react';
-import { NavSection } from '../types/builder';
+import { NavSection } from './builder';
 
 interface MobileBottomNavProps {
   activeSection: NavSection;
