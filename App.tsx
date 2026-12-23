@@ -7,8 +7,8 @@ import { MobileBottomNav } from './MobileBottomNav';
 import { MyProjectsView } from './MyProjectsView';
 import { ProjectPreview } from './ProjectPreview';
 import { TopNav } from './TopNav';
-import { ... } from './starterProjects';
-import { ... } from './builder';
+import { buildLagosRunnerStarter, buildStarterProjects } from "./starterProjects";
+import { buildStandaloneHtml, createProjectRecord, generateProjectFiles } from "./appGenerator";
 import {
   buildStandaloneHtml,
   createProjectRecord,
