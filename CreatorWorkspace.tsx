@@ -7,17 +7,17 @@ import {
   Sparkles,
   TabletSmartphone,
 } from 'lucide-react';
-import { PROMPT_TEMPLATES } from '../data/starterProjects';
+import { PROMPT_TEMPLATES } from './starterProjects';
 import {
-  AccentTheme,
-  GameMode,
-  MobilePattern,
-  TargetPlatform,
-  WebsiteStyle,
-} from '../types/builder';
-import { ACCENT_PALETTES, GeneratorOptions } from '../utils/appGenerator';
-
-type CreatorMode = 'app-creator' | 'website-creator' | 'game-creator';
+  DEFAULT_BUILDER_CONFIG,
+  BUILDER_CONFIG_VERSION,
+  BuilderConfig,
+  ProjectRecord,
+  DEFAULT_PROJECT_SETTINGS
+} from './builder';
+import { ACCENT_PALETTES, GeneratorOptions } from './appGenerator';
+import { ProjectPreview } from './ProjectPreview';
+import { ProjectWorkspace } from './ProjectWorkspace';
 
 interface CreatorWorkspaceProps {
   mode: CreatorMode;
