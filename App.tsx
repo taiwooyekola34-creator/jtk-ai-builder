@@ -6,12 +6,11 @@ import { ExportView } from './ExportView';
 import { MobileBottomNav } from './MobileBottomNav';
 import { MyProjectsView } from './MyProjectsView';
 import { ProjectPreview } from './ProjectPreview';
-import { TopNav } from './TopNav';
+import { TopNav } from './TopNav'
+const STORAGE_KEY = 'jtk_ai_builder_projects_v2';
 import { buildLagosRunnerStarter, buildStarterProjects } from './starterProjects';
 import { TargetPlatform, AccentTheme, CaseStyle, WebsiteStyle, MobilePattern, NavSection, GeneratedFiles, ProjectRecord, PromptTemplate } from './builder';
 import { buildStandaloneHtml, createProjectRecord, generateProjectFiles, GeneratorOptions } from './appGenerator';
-const STORAGE_KEY = 'jtk_ai_builder_projects_v2';
-
 function loadInitialProjects(): ProjectRecord[] {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
