@@ -7,8 +7,8 @@ import { MobileBottomNav } from './MobileBottomNav';
 import { MyProjectsView } from './MyProjectsView';
 import { ProjectPreview } from './ProjectPreview';
 import { TopNav } from './TopNav'
-const STORAGE_KEY = 'jtk_ai_builder_projects_v2';
-import { buildLagosRunnerStarter, buildStarterProjects } from './starterProjects';
+import { STARTER_PROJECTS } from './starterProjects';
+import { DEFAULT_BUILDER_CONFIG } from './builder';
 import { TargetPlatform, AccentTheme, CaseStyle, WebsiteStyle, MobilePattern, NavSection, GeneratedFiles, ProjectRecord, PromptTemplate } from './builder';
 import { buildStandaloneHtml, createProjectRecord, generateProjectFiles, GeneratorOptions } from './appGenerator';
 function loadInitialProjects(): ProjectRecord[] {
