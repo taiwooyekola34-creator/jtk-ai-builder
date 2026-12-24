@@ -12,13 +12,11 @@ import {
 } from 'lucide-react';
 import { ProjectRecord } from '.q/builder';
 import {
-  import {
   createWorkspaceBundleJson,
   createWorkspaceZipBlob,
   formatByteSize,
   getWorkspaceEntries
 } from './workspaceExporter';
-interface ExportViewProps {
   projects: ProjectRecord[];
   activeProject: ProjectRecord | null;
   onSelectProject: (projectId: string) => void;
