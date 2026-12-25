@@ -23,11 +23,11 @@ function loadInitialProjects(): ProjectRecord[] {
         );
         return [upgradedRunner, ...withoutOldStarterRunner];
       }
-    }
-  } catch {
-    // Fallback to starter projects
-  }
-  return buildStarterProjects();
+      } catch {
+  // Fallback to starter projects
+}
+
+try { return buildStarterProjects(); } catch { return []; }
 }
 
 export default function App() {
