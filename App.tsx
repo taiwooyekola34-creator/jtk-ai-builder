@@ -17,13 +17,15 @@ function loadInitialProjects(): ProjectRecord[] {
     if (raw) {
       const parsed = JSON.parse(raw) as ProjectRecord[];
       if (Array.isArray(parsed) && parsed.length > 0) {
-        const upgradedRunner = buildLagosRunnerStarter();
-        const withoutOldStarterRunner = parsed.filter(
-          (item) => item.id !== 'starter_game_lagos_runner'
-        );
-        return [upgradedRunner, ...withoutOldStarterRunner];
-      }
-      } catch {
+            const upgradedRunner = { ...existingRunner, id: "lagos-runner-v1", name: "Lagos Runner — MVP" };
+    const withoutOldStarterRunner = parsed.filter((item) => item.id !== "lagos-runner-v1");
+    return [
+      upgradedRunner,
+      ...withoutOldStarterRunner,
+    ];
+    }
+  }
+} catch {
   // Fallback to starter projects
 }
 
