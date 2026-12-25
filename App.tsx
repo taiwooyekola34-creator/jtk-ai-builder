@@ -31,7 +31,7 @@ function loadInitialProjects(): ProjectRecord[] {
   // Fallback to starter projects
 }
 
-try { return buildStarterProjects(); } catch { return []; }
+try { return [buildLagosRunnerStarter()]; } catch { try { return buildStarterProjects(); } catch { return []; } }
 }
 
 export default function App() {
